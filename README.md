@@ -1,6 +1,7 @@
 # Hi, I'm Juan Eliel Pichardo 👋
 
 **Senior Java Developer · Full Stack (Spring Boot, React) · Tech Lead**
+
 📍 Toluca, Mexico · 🕒 GMT-6 (US Central Time hours) · 💼 Available for remote freelance work
 
 I build and modernize enterprise Java applications. With 18+ years of experience, I have delivered systems for **banking, insurance, retail/e-commerce, telecom and government** clients.
@@ -11,18 +12,18 @@ I build and modernize enterprise Java applications. With 18+ years of experience
 
 ## 🛠️ Tech Stack
 
-**Backend:** Java 8/11/17/21 · Spring Boot · Spring Cloud · Spring Security (OAuth2/JWT) · Hibernate/JPA · REST & SOAP
-**Frontend:** React · Redux · Angular · TypeScript
-**Data:** Oracle · DB2 (AS400) · PostgreSQL · MongoDB · MySQL
-**Cloud & Servers:** AWS (EC2, S3, Lambda, RDS, API Gateway) · WebSphere Liberty · Tomcat
-**DevOps & Quality:** Maven · Jenkins · GitHub Actions · GitLab CI · SonarQube · JUnit 5 · Mockito
-**Currently learning:** Kafka · Docker · Kubernetes
+- **Backend:** Java 8/11/17/21 · Spring Boot · Spring Cloud · Spring Security (OAuth2/JWT) · Hibernate/JPA · REST & SOAP
+- **Frontend:** React · Redux · Angular · TypeScript
+- **Data:** Oracle · DB2 (AS400) · PostgreSQL · MongoDB · MySQL
+- **Cloud & Servers:** AWS (EC2, S3, Lambda, RDS, API Gateway) · WebSphere Liberty · Tomcat
+- **DevOps & Quality:** Maven · Jenkins · GitHub Actions · GitLab CI · SonarQube · JUnit 5 · Mockito
+- **Currently learning:** Kafka · Docker · Kubernetes
 
 ## 📂 Featured Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| Coming soon |
+| Projects coming soon: Spring Boot REST API and Kafka microservices |
 
 ## 🤝 How I can help
 
